@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-System R AI provides an agentic capital efficiency and treasury risk engine for family offices, funds, and corporate treasuries. It offers continuous delta management, treasury sweep optimization, and automated risk enforcement across global asset classes, leveraging AI-driven decision workflows and secure data architecture.
+System R AI provides an agentic capital efficiency and treasury risk engine that serves family offices, investment funds, and corporate treasury departments. The software offers non‑custodial delta balancing, treasury sweep optimization, and continuous risk management while keeping financial data within a controlled environment and not using it to train public AI models.
 
-**Areas:** Finance · AI · Treasury · CapitalEfficiency · RiskManagement · Company
+**Areas:** capital efficiency · treasury risk · family offices · investment funds · corporate treasury · AI risk engine
 
 ## System R AI on APIs.io
 
@@ -94,18 +94,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.5** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 9.9** — minimal · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 27.7 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -131,11 +131,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/systemr-ai/](https://apis.io/providers/systemr-ai/).
 
